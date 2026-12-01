@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 1. 과제 바인더 보드 (화이트 클립보드) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,28 h44 c3.3,0 6,2.7 6,6 v48 c0,3.3 -2.7,6 -6,6 h-44 c-3.3,0 -6,-2.7 -6,-6 v-48 c0,-3.3 2.7,-6 6,-6 z" />
+
+    <!-- 2. 클립보드 상단 집게 바인더 (골드 앰버) -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M44,22 h20 c1.1,0 2,0.9 2,2 v8 h-24 v-8 c0,-1.1 0.9,-2 2,-2 z" />
+
+    <!-- 3. 과제 완료 수락 체크마크 (에메랄드 그린) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#10B981"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M38,44 l6,6 l16,-16" />
+
+    <!-- 4. 과제 세부 문서 가이드 라인 (인디고 쿨 슬레이트) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#6366F1"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M38,58 h32" />
+
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#94A3B8"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M38,68 h22" />
+
+    <!-- 5. 우측 상단 마감 시계 배지 (앰버 골드 알람 원) -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M78,38 m-12,0 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M78,38 m-10,0 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0" />
+
+    <!-- 시계 바늘 (딥 인디고) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#3730A3"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M78,32 v6 h4" />
+
+</vector>

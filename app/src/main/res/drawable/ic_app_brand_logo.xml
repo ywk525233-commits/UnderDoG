@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- 1. 펼쳐진 과제 노트 백그라운드 캔버스 (화이트) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,24 h56 c4.4,0 8,3.6 8,8 v56 c0,4.4 -3.6,8 -8,8 h-56 c-4.4,0 -8,-3.6 -8,-8 v-56 c0,-4.4 3.6,-8 8,-8 z" />
+
+    <!-- 2. 과제 바인더 상단 슬롯 (앰버 골드) -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M48,16 h24 c2.2,0 4,1.8 4,4 v8 h-32 v-8 c0,-2.2 1.8,-4 4,-4 z" />
+
+    <!-- 3. 완수 체크마크 (에메랄드 그린) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#10B981"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M40,50 l10,10 l22,-22" />
+
+    <!-- 4. 과제 세부 문서 가이드 라인 (인디고 블루) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#6366F1"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M40,70 h40" />
+
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#94A3B8"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M40,80 h28" />
+
+    <!-- 5. 우측 상단 3D 독촉 황금 알람 종 엠블럼 -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M92,30 m-14,0 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M92,30 m-11,0 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0" />
+
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#3730A3"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M92,23 v7 h5" />
+
+</vector>

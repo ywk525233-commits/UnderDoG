@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 버튼을 누르고 있을 때의 효과 -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#3730A3"
+                android:endColor="#1E1B4B"
+                android:angle="0" />
+            <corners android:radius="14dp" />
+        </shape>
+    </item>
+    <!-- 평소 기본 상태 (현대적인 모던 인디고 그라데이션) -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#6366F1"
+                android:endColor="#4F46E5"
+                android:angle="0" />
+            <corners android:radius="14dp" />
+        </shape>
+    </item>
+</selector>

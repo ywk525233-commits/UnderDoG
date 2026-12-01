@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ========================================== -->
+    <!-- 1. 앱 메인 브랜드 테마 컬러 (Modern Indigo Palette) -->
+    <!-- ========================================== -->
+    <color name="primary">#4F46E5</color>         <!-- 현대적인 차분한 인디고 블루 -->
+    <color name="primary_variant">#3730A3</color> <!-- 상단 스마트폰 상태바 딥 인디고 -->
+    <color name="primary_light">#E0E7FF</color>   <!-- 연한 인디고 블루 틴트 -->
+    <color name="primary_alpha10">#1A4F46E5</color> <!-- 투명도 10% 블루 (배경 강조) -->
+
+    <!-- ========================================== -->
+    <!-- 2. 신호등 D-Day & 상태 컬러 (Vivid Modern Colors) -->
+    <!-- ========================================== -->
+    <color name="error">#EF4444</color>           <!-- 비비드 크림슨 레드 (D-3 이내 / 만료) -->
+    <color name="accent">#F59E0B</color>          <!-- 비비드 앰버 오렌지 (진행중 / D-7) -->
+    <color name="success">#10B981</color>         <!-- 비비드 에메랄드 그린 (제출완료) -->
+    <color name="success_bg">#D1FAE5</color>      <!-- 연녹색 배지 백그라운드 컬러 -->
+
+    <!-- ========================================== -->
+    <!-- 3. 메모 및 참고 자료실 서브 컴포넌트 컬러 -->
+    <!-- ========================================== -->
+    <color name="memo_box_bg">#FEF3C7</color>     <!-- 현대적인 은은한 웜 옐로우 포스트잇 배경 -->
+    <color name="file_pdf">#DC2626</color>        <!-- PDF 문서 아이콘 전용 레드 -->
+    <color name="file_word">#2563EB</color>       <!-- Word/Docx 문서 아이콘 전용 블루 -->
+    <color name="file_etc">#475569</color>        <!-- 기타 일반 압축파일 아이콘 슬레이트 -->
+
+    <!-- ========================================== -->
+    <!-- 4. 기본 무채색 및 UI 프레임 제어용 컬러 세트 -->
+    <!-- ========================================== -->
+    <color name="white">#FFFFFF</color>           <!-- 기본 순백색 -->
+    <color name="background_light">#F8FAFC</color> <!-- 현대적인 프리미엄 윈도우 슬레이트 미색 배경 -->
+    <color name="card_background">#FFFFFF</color>  <!-- 과제 카드 아이템 백그라운드 -->
+
+    <!-- 텍스트 계층 구조 분리 -->
+    <color name="text_main">#0F172A</color>       <!-- 메인 본문 및 대형 타이틀 딥 슬레이트 -->
+    <color name="text_sub">#64748B</color>        <!-- 서브 가이드 및 과목명 쿨 그레이 -->
+    <color name="text_hint">#94A3B8</color>       <!-- 입력 폼 힌트 문자열 연회색 -->
+
+    <!-- 경계선 및 컴포넌트 제약 속성 상태 컬러 -->
+    <color name="border_gray">#E2E8F0</color>     <!-- 현대적인 은은한 테두리선 및 구분선 -->
+    <color name="btn_disabled">#CBD5E1</color>    <!-- 버튼 비활성화 상태 회색 배경 -->
+    <color name="text_disabled">#94A3B8</color>   <!-- 버튼 비활성화 상태 텍스트 색상 -->
+</resources>

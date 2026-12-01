@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:fitsSystemWindows="true"
+    android:background="@color/background_light">
+
+    <!-- 상단 툴바 영역 (메인 화면과 통일된 인디고 브랜드 헤더) -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:background="@drawable/bg_gradient_button"
+        android:elevation="4dp"
+        android:paddingHorizontal="16dp">
+
+        <ImageButton
+            android:id="@+id/btnDetailBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_centerVertical="true"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:contentDescription="뒤로가기"
+            android:src="@android:drawable/ic_menu_revert"
+            app:tint="@color/white" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="과제 상세 정보"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- 과제 상세 카드 컨테이너 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:background="@drawable/bg_item_card"
+                android:elevation="2dp"
+                android:layout_marginBottom="16dp">
+
+                <!-- 과목명 전용 테마 배지 -->
+                <TextView
+                    android:id="@+id/tvDetailSubject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/white"
+                    android:background="@drawable/bg_dday_badge"
+                    android:paddingHorizontal="10dp"
+                    android:paddingVertical="3dp"
+                    android:text="과목명"
+                    android:layout_marginBottom="10dp"/>
+
+                <!-- 과제 대형 타이틀 -->
+                <TextView
+                    android:id="@+id/tvDetailTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="과제 제목"
+                    android:textColor="@color/text_main"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="16dp"/>
+
+                <!-- 제출 상태 가이드 -->
+                <TextView
+                    android:id="@+id/tvDetailStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="제출 상태 : 진행 중"
+                    android:textColor="@color/primary"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp"/>
+
+                <!-- 마감일시 및 D-Day 배지 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginBottom="16dp">
+
+                    <ImageView
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:src="@android:drawable/ic_menu_recent_history"
+                        app:tint="@color/text_sub"
+                        android:contentDescription="시계" />
+
+                    <TextView
+                        android:id="@+id/tvDetailDate"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="2026.11.09 (월) 23:59"
+                        android:textColor="@color/text_sub"
+                        android:textSize="13sp"
+                        android:layout_marginStart="6dp"/>
+
+                    <TextView
+                        android:id="@+id/tvDetailDday"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/bg_dday_badge"
+                        android:textColor="@color/white"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:text="D-3" />
+                </LinearLayout>
+
+                <!-- 실시간 초단위 카운트다운 타이머 배너 -->
+                <TextView
+                    android:id="@+id/tvDetailCountdown"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_rounded_edittext"
+                    android:backgroundTint="#FEF3C7"
+                    android:textColor="#B45309"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:layout_marginBottom="14dp"
+                    android:visibility="gone"
+                    android:text="⏱️ 마감까지 남은 시간: 05시간 12분 30초"/>
+
+                <!-- 얇은 구분선 라이너 -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/border_gray"
+                    android:layout_marginBottom="16dp" />
+
+                <!-- 과제 설명 대항목 타이틀 -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="과제 내용 및 설명"
+                    android:textColor="@color/text_main"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:id="@+id/tvDetailDescription"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="과제 설명 내용이 없습니다."
+                    android:textColor="@color/text_main"
+                    android:textSize="15sp"
+                    android:lineSpacingExtra="5dp"/>
+            </LinearLayout>
+
+            <!-- 첨부파일 섹션 (상세 화면 통합) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📁 첨부파일"
+                android:textColor="@color/text_main"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="10dp"/>
+
+            <LinearLayout
+                android:id="@+id/llDetailAttachmentsContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/tvDetailNoFiles"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="첨부된 파일이 없습니다."
+                android:textColor="@color/text_sub"
+                android:textSize="13sp"
+                android:gravity="center"
+                android:layout_marginBottom="12dp"/>
+
+            <Button
+                android:id="@+id/btnDetailAddFile"
+                android:layout_width="match_parent"
+                android:layout_height="42dp"
+                android:backgroundTint="@color/white"
+                android:text="＋ 첨부파일 추가 (최대 10MB)"
+                android:textColor="@color/primary"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- 알림 설정 보기 진입 링크 상자 카드 -->
+            <LinearLayout
+                android:id="@+id/btnGoNotification"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_item_card"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="16dp"
+                android:layout_marginBottom="20dp"
+                android:clickable="true"
+                android:focusable="true">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="⏰ 알림 설정 보기"
+                    android:textColor="@color/text_main"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="&gt;"
+                    android:textColor="@color/text_sub" />
+            </LinearLayout>
+
+            <!-- 제출 완료 체크 버튼 -->
+            <Button
+                android:id="@+id/btnCheckSubmit"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:backgroundTint="@color/primary"
+                android:text="제출 완료 체크"
+                android:textColor="@color/white"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="10dp"/>
+
+            <!-- 과제 수정하기 버튼 -->
+            <Button
+                android:id="@+id/btnEditAssignment"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:backgroundTint="@color/primary_variant"
+                android:text="과제 수정하기"
+                android:textColor="@color/white"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="10dp"/>
+
+            <!-- 과제 삭제 버튼 -->
+            <Button
+                android:id="@+id/btnDeleteAssignment"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:backgroundTint="@color/error"
+                android:text="과제 삭제하기"
+                android:textColor="@color/white"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="28dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

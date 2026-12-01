@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:fitsSystemWindows="true"
+    android:background="@color/background_light">
+
+    <!-- 1. 상단 타이틀 바 툴바 (메인 화면과 통일된 인디고 브랜드 헤더) -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:background="@drawable/bg_gradient_button"
+        android:elevation="4dp"
+        android:paddingHorizontal="16dp">
+
+        <ImageButton
+            android:id="@+id/btnNotifyBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_centerVertical="true"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:contentDescription="뒤로가기"
+            android:src="@android:drawable/ic_menu_revert"
+            app:tint="@color/white" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="알림 설정"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+    <!-- 2. 본문 영역 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- 선택된 과제 정보 요약 카드 박스 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_item_card"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="24dp">
+
+            <ImageView
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:src="@android:drawable/ic_lock_idle_alarm"
+                app:tint="@color/primary"
+                android:contentDescription="시계 아이콘" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginLeft="12dp">
+
+                <TextView
+                    android:id="@+id/tvNotifyCardTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="자료구조 과제"
+                    android:textColor="@color/text_main"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvNotifyCardDate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="2026.10.12 (월) 23:59"
+                    android:textColor="@color/text_sub"
+                    android:textSize="13sp"
+                    android:layout_marginTop="2dp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvNotifyCardDday"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/ic_status_dot"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="3dp"
+                android:text="D-3"
+                android:textColor="@color/white"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- 알림 시간 설정 타이틀 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="알림 시간 설정"
+            android:textColor="@color/text_main"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="마감 전 알림을 받을 시간을 선택하세요."
+            android:textColor="@color/text_sub"
+            android:textSize="13sp"
+            android:layout_marginTop="2dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- 하루 전 / 3시간 전 / 1시간 전 라디오 버튼 그룹 구조 -->
+        <RadioGroup
+            android:id="@+id/rgTimeOffset"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="28dp">
+
+            <!-- 하루 전 라디오 단추 -->
+            <RadioButton
+                android:id="@+id/rbOneDay"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:background="@drawable/bg_item_card"
+                android:buttonTint="@color/primary"
+                android:layout_marginBottom="8dp"
+                android:paddingHorizontal="12dp"
+                android:text="하루 전\n마감일 1일 전에 알림을 받습니다."
+                android:textColor="@color/text_main"
+                android:textSize="14sp"
+                android:checked="true" />
+
+            <!-- 3시간 전 라디오 단추 -->
+            <RadioButton
+                android:id="@+id/rbThreeHours"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:background="@drawable/bg_item_card"
+                android:buttonTint="@color/primary"
+                android:layout_marginBottom="8dp"
+                android:paddingHorizontal="12dp"
+                android:text="3시간 전\n마감 3시간 전에 알림을 받습니다."
+                android:textColor="@color/text_main"
+                android:textSize="14sp" />
+
+            <!-- 1시간 전 라디오 단추 -->
+            <RadioButton
+                android:id="@+id/rbOneHour"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:background="@drawable/bg_item_card"
+                android:buttonTint="@color/primary"
+                android:paddingHorizontal="12dp"
+                android:text="1시간 전\n마감 1시간 전에 알림을 받습니다."
+                android:textColor="@color/text_main"
+                android:textSize="14sp" />
+        </RadioGroup>
+
+        <!-- 마감 알림 받기 온/오프 토글 스위치 단락 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:background="@drawable/bg_item_card"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="16dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@android:drawable/ic_popup_reminder"
+                app:tint="@color/text_sub"
+                android:contentDescription="알림 스위치 아이콘" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginLeft="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="마감 알림 받기"
+                    android:textColor="@color/text_main"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="선택한 시간에 알림을 받을 수 있습니다."
+                    android:textColor="@color/text_sub"
+                    android:textSize="12sp"
+                    android:layout_marginTop="1dp" />
+            </LinearLayout>
+
+            <Switch
+                android:id="@+id/switchNotifyToggle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:thumbTint="@color/primary"
+                android:trackTint="@color/primary_light"
+                tools:ignore="UseSwitchCompatOrMaterialXml" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- 하단 고정 사각형 '저장' 인터랙션 액션 버튼 -->
+    <Button
+        android:id="@+id/btnSaveNotification"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:backgroundTint="@color/primary"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:text="저장"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:shape="rectangle" />
+
+</LinearLayout>

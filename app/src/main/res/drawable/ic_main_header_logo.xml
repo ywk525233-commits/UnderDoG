@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="180dp"
+    android:height="48dp"
+    android:viewportWidth="180"
+    android:viewportHeight="48">
+
+    <!-- 1. 좌측 3D 황금 종 & 에메랄드 완수 엠블럼 (왼쪽 바짝 밀착) -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M14,10 A10,10 0 0,0 4,20 v8 h20 v-8 A10,10 0 0,0 14,10 Z" />
+    <path
+        android:fillColor="#D97706"
+        android:pathData="M10,28 a4,4 0 0,0 8,0 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#10B981"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M20,16 l5,5 l10,-10" />
+
+    <!-- 2. '과제 알리미' 고유 벡터 타이포그래피 -->
+    <!-- [과] -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M40,12 h12 v10 M46,22 v6 M38,28 h16 M58,10 v18 M58,19 h5" />
+
+    <!-- [제] -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M68,12 h12 l-9,10 M72,19 l7,9 M83,19 h5 M88,10 v18 M93,10 v18 M88,19 h5" />
+
+    <!-- [알] -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M102,14 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M116,10 v12 M116,16 h5 M102,24 h14 v3 h-14 v3 h14" />
+
+    <!-- [리] -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M127,10 h12 v5 h-12 v5 h12 M144,10 v18" />
+
+    <!-- [미] -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M153,12 h11 v11 h-11 z M170,10 v18" />
+
+    <!-- 3. 밑줄 그라데이션 포인트 라인 -->
+    <path android:pathData="M4,38 h172 v3 h-172 z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="4"
+                android:startY="38"
+                android:endX="176"
+                android:endY="41"
+                android:type="linear">
+                <item android:color="#F59E0B" android:offset="0.0" />
+                <item android:color="#10B981" android:offset="0.5" />
+                <item android:color="#818CF8" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+</vector>

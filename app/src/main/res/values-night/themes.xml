@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme (다크 모드 환경에서도 최신 Material 3 규격과 무결성 유지) -->
+    <style name="Base.Theme.UnderDoG" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- 기본 모드와 색상 톤을 동일하게 맵핑하여 스타일 톤 무결성 유지 -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant" tools:targetApi="l">@color/primary_variant</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorOnSecondary">@color/text_main</item>
+        <item name="colorError">@color/error</item>
+
+        <item name="android:windowBackground">@color/background_light</item>
+        <item name="colorSurface">@color/card_background</item>
+
+        <!-- 야간 모드에서도 상단바 색상을 인디고 블루 컬러로 유지 -->
+        <item name="android:statusBarColor">@color/primary_variant</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- 실제 다크 모드 시 앱에 반영되는 최종 테마 -->
+    <style name="Theme.UnderDoG" parent="Base.Theme.UnderDoG" />
+
+</resources>

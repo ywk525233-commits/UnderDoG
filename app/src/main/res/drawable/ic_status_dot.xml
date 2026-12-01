@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <!-- 기본은 진행중 상태의 레드/오렌지 계열 색상 (코드에서 동적 변경 가능) -->
+    <solid android:color="#E53935" />
+    <size
+        android:width="12dp"
+        android:height="12dp" />
+</shape>

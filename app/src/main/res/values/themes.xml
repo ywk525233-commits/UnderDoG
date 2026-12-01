@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme (Material 3 기반 세련된 모던 테마) -->
+    <style name="Base.Theme.UnderDoG" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- colors.xml 인디고 블루 팔레트 바인딩 -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant" tools:targetApi="l">@color/primary_variant</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- 보조 포인트 및 강조 색상 바인딩 -->
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorOnSecondary">@color/text_main</item>
+        <item name="colorError">@color/error</item>
+
+        <!-- 윈도우 기본 배경색 및 컴포넌트 표면 배경색 통일 -->
+        <item name="android:windowBackground">@color/background_light</item>
+        <item name="colorSurface">@color/card_background</item>
+
+        <!-- 세련된 라운디드 독창적 폰트 시스템 글로벌 등록 -->
+        <item name="android:fontFamily">sans-serif-medium</item>
+
+        <!-- 상단바 세련된 인디고 블루 깔맞춤 -->
+        <item name="android:statusBarColor">@color/primary_variant</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- 💡 [알림창 다이얼로그 커스텀] 토스트처럼 부드럽고 동글동글한 모던 팝업 테마 글로벌 등록 -->
+        <item name="alertDialogTheme">@style/CustomAlertDialogTheme</item>
+        <item name="materialAlertDialogTheme">@style/CustomAlertDialogTheme</item>
+    </style>
+
+    <!-- 커스텀 알림창 다이얼로그 팝업 스타일 (24dp 둥근 곡률, 부드러운 글꼴) -->
+    <style name="CustomAlertDialogTheme" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="shapeAppearanceOverlay">@style/CustomDialogCorners</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnSurface">@color/text_main</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="CustomDialogCorners" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">24dp</item>
+    </style>
+
+    <!-- 실제 앱에 적용되는 최종 테마 -->
+    <style name="Theme.UnderDoG" parent="Base.Theme.UnderDoG" />
+
+</resources>

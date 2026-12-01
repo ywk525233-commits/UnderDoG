@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "719095205886",
+    "project_id": "underdog-a4b8c",
+    "storage_bucket": "underdog-a4b8c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:719095205886:android:a3213a6247fda11889baaf",
+        "android_client_info": {
+          "package_name": "com.underdog.underdog"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuI-8kb1Q2_H-lhDnDXOy_ZJTKa2xmo_Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:background="@drawable/bg_gradient_button">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <!-- '과제 알리미' 커스텀 벡터 타이포그래피 그래픽 브랜드 로고 -->
+        <ImageView
+            android:layout_width="280dp"
+            android:layout_height="110dp"
+            android:contentDescription="과제 알리미 브랜드 로고"
+            android:src="@drawable/ic_assignment_notifier_brand_logo" />
+
+        <ProgressBar
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:indeterminateTint="@color/white"
+            android:layout_marginTop="28dp"/>
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="36dp"
+        android:text="마감을 놓치지 않는 스마트한 과제 관리"
+        android:textColor="@color/primary_light"
+        android:textSize="12sp" />
+
+</RelativeLayout>
